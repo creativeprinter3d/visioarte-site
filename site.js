@@ -12,7 +12,7 @@
     "tab": "Peças",
     "legacy": 1,
     "background": "assets/luminarias/hero-v2.webp",
-    "circle": "assets/luminarias/espiral.webp"
+    "circle": "assets/luminarias/colecao-espiral/cartao.webp"
   },
   {
     "name": "Móveis",

@@ -50,8 +50,8 @@
        '</div><small id="exp-luz-note">Visualização conceitual criada com ajustes de luz e cor na imagem existente.</small>' +
       '</div>' +
       '<figure class="exp-luz__media" style="--exp-brightness:.82;--exp-sat:1.08;--exp-glow:.70">' +
-       '<img src="assets/luminarias/onda.webp" alt="Luminária de mesa Onda utilizada para simular a variação visual da luz" width="720" height="900" loading="lazy" decoding="async">' +
-       '<figcaption>ONDA · SIMULAÇÃO VISUAL</figcaption>' +
+       '<img src="assets/luminarias/colecao-espiral/luz.webp" alt="Luminária da Coleção Espiral utilizada para simular a variação visual da luz" width="720" height="900" loading="lazy" decoding="async">' +
+       '<figcaption>ESPIRAL · SIMULAÇÃO VISUAL</figcaption>' +
       '</figure>';
     intro.after(section);
     const slider = section.querySelector('#exp-luz-range');
@@ -77,7 +77,7 @@
   }
 
 
-  /* V2: camadas da própria fotografia real da Onda.
+  /* V2: camadas da própria imagem da Espiral.
      Sem trocar produto, adicionar fonte luminosa fictícia ou simular potência real. */
   function lampRealista() {
     const intro = document.querySelector('#lightingPage .light-intro');
@@ -89,7 +89,7 @@
     section.setAttribute('aria-labelledby', 'exp-luz-title');
     section.innerHTML =
       '<div class="exp-luz__text">' +
-       '<p class="eyebrow">LABORATÓRIO DE LUZ · ONDA</p>' +
+       '<p class="eyebrow">LABORATÓRIO DE LUZ · ESPIRAL</p>' +
        '<h2 id="exp-luz-title">A luz muda o ambiente.</h2>' +
        '<p>Explore como uma iluminação quente valoriza as curvas e os relevos da luminária. Observe a peça, os reflexos na mesa e a atmosfera ao redor.</p>' +
        '<div class="exp-luz__control">' +
@@ -105,22 +105,22 @@
          '<output id="exp-luz-output" for="exp-luz-range" aria-live="polite">70%</output>' +
         '</div>' +
        '</div>' +
-       '<small id="exp-luz-note">Simulação conceitual: usamos a mesma fotografia em camadas para representar a peça apagada e diferentes níveis de brilho. Não corresponde a medições reais de luminosidade nem à temperatura da fonte de luz.</small>' +
+       '<small id="exp-luz-note">Simulação conceitual: usamos a mesma imagem em camadas para representar a peça apagada e diferentes níveis de brilho. Não corresponde a medições reais de luminosidade nem à temperatura da fonte de luz.</small>' +
       '</div>' +
       '<figure class="exp-luz__media exp-luz__media--v2" data-light-state="on" ' +
           'style="--exp-level:.70;--exp-shade:.23;--exp-pool:.30;--exp-wall:.15;--exp-contact:.20">' +
        '<div class="exp-luz__scene">' +
-        '<img class="exp-luz__base" src="assets/luminarias/onda.webp" ' +
-         'alt="Luminária Onda sobre uma mesa, com curvas impressas em 3D e luz quente simulada" ' +
+        '<img class="exp-luz__base" src="assets/luminarias/colecao-espiral/luz.webp" ' +
+         'alt="Imagem ilustrativa de uma peça da Coleção Espiral e luz quente simulada" ' +
          'width="720" height="900" loading="lazy" decoding="async">' +
-        '<img class="exp-luz__lit" src="assets/luminarias/onda.webp" alt="" ' +
+        '<img class="exp-luz__lit" src="assets/luminarias/colecao-espiral/luz.webp" alt="" ' +
          'aria-hidden="true" width="720" height="900" loading="lazy" decoding="async">' +
         '<span class="exp-luz__shade" aria-hidden="true"></span>' +
         '<span class="exp-luz__wall" aria-hidden="true"></span>' +
         '<span class="exp-luz__pool" aria-hidden="true"></span>' +
         '<span class="exp-luz__contact" aria-hidden="true"></span>' +
        '</div>' +
-       '<figcaption><span>ONDA · CENA ILUSTRATIVA</span><small id="exp-luz-state">Luz acesa · 70%</small></figcaption>' +
+       '<figcaption><span>ESPIRAL · CENA ILUSTRATIVA</span><small id="exp-luz-state">Luz acesa · 70%</small></figcaption>' +
       '</figure>';
 
     intro.after(section);
