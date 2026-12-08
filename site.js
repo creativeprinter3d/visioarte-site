@@ -11,7 +11,7 @@
     "destination": "pecas/luminarias",
     "tab": "Peças",
     "legacy": 1,
-    "background": "assets/luminarias/hero.webp",
+    "background": "assets/luminarias/hero-v2.webp",
     "circle": "assets/luminarias/espiral.webp"
   },
   {

@@ -19,7 +19,7 @@
     {name:'Matéria-prima',image:'pellets.webp',detail:'Seleção e preparação do material conforme os requisitos do projeto.'},
     {name:'Preparação',image:'extrusora.webp',detail:'Alimentação e preparação da extrusão antes da construção da peça.'},
     {name:'Fabricação',image:'impressao.webp',detail:'Deposição de material em camadas, seguindo o percurso definido.'},
-    {name:'Peça final',image:'../luminarias/hero.webp',detail:'O resultado reúne geometria, textura e as escolhas feitas durante o projeto.'}
+    {name:'Peça final',image:'../luminarias/hero-v2.webp',detail:'O resultado reúne geometria, textura e as escolhas feitas durante o projeto.'}
   ];
 
   function addStyles() {
