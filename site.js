@@ -25,14 +25,14 @@
     "circle": "assets/moveis-exteriores/circulo-banco.svg"
   },
   {
-    "name": "Vasos e Decoração",
+    "name": "Mesas e Decoração",
     "kicker": "FORMAS PARA COMPOR",
     "phrase": "Vasos, centros de mesa e peças decorativas. Design, curvas e texturas para dar identidade ao seu espaço.",
     "destination": "pecas/vasos-decoracao",
     "tab": "Peças",
     "legacy": 2,
     "background": "assets/vasos-decoracao/fundo-conceito.svg",
-    "circle": "assets/vasos-decoracao/circulo-conceito.svg"
+    "circle": "assets/vasos-decoracao/mesa-espiral-v1.webp"
   },
   {
     "name": "Painéis e Divisórias",
@@ -164,7 +164,7 @@
   const universes=groups.map(g=>({...collections.find(c=>c.destination===g.imageDestination),...g,destination:g.members.length===1?g.members[0]:'areas/'+g.slug}));
   const homeSlots=universes.map(g=>{const i=collections.findIndex(c=>c.destination===g.imageDestination),background=collections.findIndex(c=>c.destination===(g.backgroundDestination||g.imageDestination));return [slots[background*2],slots[i*2+1]];});
   const groupForDestination=destination=>groups.find(g=>destination==='areas/'+g.slug||g.members.includes(destination));
-  const detailPages={"moveis":{"id":"furniturePage","title":"Móveis"},"vasos-decoracao":{"id":"decorPage","title":"Vasos e Decoração"},"paineis-divisorias":{"id":"panelsPage","title":"Painéis e Divisórias"},"arte-esculturas":{"id":"artPage","title":"Arte e Esculturas"},"jardins-areas-externas":{"id":"gardenPage","title":"Jardins e Áreas Externas"},"revestimentos-fachadas":{"id":"facadePage","title":"Revestimentos e Fachadas"},"pets-design":{"id":"petPage","title":"Pets e Design"},"cubas-lavabos":{"id":"basinPage","title":"Cubas e Lavabos"},"nautica-componentes":{"id":"nauticalPage","title":"Náutica e Componentes"},"ceramica-utilitarios":{"id":"ceramicPage","title":"Cerâmica e Utilitários"},"luminarias":{"id":"lightingPage","title":"Luminárias"}};
+  const detailPages={"moveis":{"id":"furniturePage","title":"Móveis"},"vasos-decoracao":{"id":"decorPage","title":"Mesas e Decoração"},"paineis-divisorias":{"id":"panelsPage","title":"Painéis e Divisórias"},"arte-esculturas":{"id":"artPage","title":"Arte e Esculturas"},"jardins-areas-externas":{"id":"gardenPage","title":"Jardins e Áreas Externas"},"revestimentos-fachadas":{"id":"facadePage","title":"Revestimentos e Fachadas"},"pets-design":{"id":"petPage","title":"Pets e Design"},"cubas-lavabos":{"id":"basinPage","title":"Cubas e Lavabos"},"nautica-componentes":{"id":"nauticalPage","title":"Náutica e Componentes"},"ceramica-utilitarios":{"id":"ceramicPage","title":"Cerâmica e Utilitários"},"luminarias":{"id":"lightingPage","title":"Luminárias"}};
   const records=new Map();
   const source=slot=>records.get(slot.id)?.dataUrl||slot.source||'';
   const sized=(url,size)=>/^(data:|blob:)/.test(url)?url:url.replace('w=2400','w='+size);
