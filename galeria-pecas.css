@@ -55,3 +55,8 @@
 }
 
 .galeria__quadro .dev-faixa{border-radius:4px 4px 0 0;z-index:6}
+
+/* foto que aparece inteira: o cartao tem a proporcao da foto e ela nao corre nem amplia */
+.galeria__peca.alto[data-inteira]{width:calc(68vh * 0.6100)}
+.galeria__peca[data-inteira] .galeria__quadro img{left:0;width:100%;transform:none!important}
+@media (max-width:700px){.galeria__peca.alto[data-inteira]{width:calc(56vh * 0.6100)}}
